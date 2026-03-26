@@ -1,0 +1,17 @@
+C:\Users\Asus\RiderProjects\LabISS\LabISS\bin\Debug\net9.0\LabISS.exe
+C:\Users\Asus\RiderProjects\LabISS\LabISS\bin\Debug\net9.0\LabISS.deps.json
+C:\Users\Asus\RiderProjects\LabISS\LabISS\bin\Debug\net9.0\LabISS.runtimeconfig.json
+C:\Users\Asus\RiderProjects\LabISS\LabISS\bin\Debug\net9.0\LabISS.dll
+C:\Users\Asus\RiderProjects\LabISS\LabISS\bin\Debug\net9.0\LabISS.pdb
+C:\Users\Asus\RiderProjects\LabISS\LabISS\bin\Debug\net9.0\System.Windows.Forms.DataVisualization.dll
+C:\Users\Asus\RiderProjects\LabISS\LabISS\obj\Debug\net9.0\LabISS.csproj.AssemblyReference.cache
+C:\Users\Asus\RiderProjects\LabISS\LabISS\obj\Debug\net9.0\LabISS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\RiderProjects\LabISS\LabISS\obj\Debug\net9.0\LabISS.AssemblyInfoInputs.cache
+C:\Users\Asus\RiderProjects\LabISS\LabISS\obj\Debug\net9.0\LabISS.AssemblyInfo.cs
+C:\Users\Asus\RiderProjects\LabISS\LabISS\obj\Debug\net9.0\LabISS.csproj.CoreCompileInputs.cache
+C:\Users\Asus\RiderProjects\LabISS\LabISS\obj\Debug\net9.0\LabISS.csproj.Up2Date
+C:\Users\Asus\RiderProjects\LabISS\LabISS\obj\Debug\net9.0\LabISS.dll
+C:\Users\Asus\RiderProjects\LabISS\LabISS\obj\Debug\net9.0\refint\LabISS.dll
+C:\Users\Asus\RiderProjects\LabISS\LabISS\obj\Debug\net9.0\LabISS.pdb
+C:\Users\Asus\RiderProjects\LabISS\LabISS\obj\Debug\net9.0\LabISS.genruntimeconfig.cache
+C:\Users\Asus\RiderProjects\LabISS\LabISS\obj\Debug\net9.0\ref\LabISS.dll

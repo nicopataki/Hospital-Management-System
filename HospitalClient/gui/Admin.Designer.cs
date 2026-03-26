@@ -1,0 +1,244 @@
+﻿using System.ComponentModel;
+
+namespace LabISS;
+
+partial class Admin
+{
+    /// <summary>
+    /// Required designer variable.
+    /// </summary>
+    private IContainer components = null;
+
+    /// <summary>
+    /// Clean up any resources being used.
+    /// </summary>
+    /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+    protected override void Dispose(bool disposing)
+    {
+        if (disposing && (components != null))
+        {
+            components.Dispose();
+        }
+
+        base.Dispose(disposing);
+    }
+
+    #region Windows Form Designer generated code
+
+    /// <summary>
+    /// Required method for Designer support - do not modify
+    /// the contents of this method with the code editor.
+    /// </summary>
+    private void InitializeComponent()
+    {
+        label1 = new System.Windows.Forms.Label();
+        label2 = new System.Windows.Forms.Label();
+        dataGridView1 = new System.Windows.Forms.DataGridView();
+        NameColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+        PriceColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+        DescriptionColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+        button1 = new System.Windows.Forms.Button();
+        button2 = new System.Windows.Forms.Button();
+        button3 = new System.Windows.Forms.Button();
+        label3 = new System.Windows.Forms.Label();
+        textBox1 = new System.Windows.Forms.TextBox();
+        label4 = new System.Windows.Forms.Label();
+        textBox2 = new System.Windows.Forms.TextBox();
+        label5 = new System.Windows.Forms.Label();
+        textBox3 = new System.Windows.Forms.TextBox();
+        button4 = new System.Windows.Forms.Button();
+        ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
+        SuspendLayout();
+        // 
+        // label1
+        // 
+        label1.Font = new System.Drawing.Font("Trebuchet MS", 13.8F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)), System.Drawing.GraphicsUnit.Point, ((byte)0));
+        label1.ForeColor = System.Drawing.Color.DarkSlateGray;
+        label1.Location = new System.Drawing.Point(316, 19);
+        label1.Name = "label1";
+        label1.Size = new System.Drawing.Size(212, 64);
+        label1.TabIndex = 0;
+        label1.Text = "Management";
+        // 
+        // label2
+        // 
+        label2.Font = new System.Drawing.Font("Trebuchet MS", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)0));
+        label2.Location = new System.Drawing.Point(21, 67);
+        label2.Name = "label2";
+        label2.Size = new System.Drawing.Size(172, 40);
+        label2.TabIndex = 1;
+        label2.Text = "List of all drugs:";
+        // 
+        // dataGridView1
+        // 
+        dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+        dataGridView1.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] { NameColumn, PriceColumn, DescriptionColumn });
+        dataGridView1.Location = new System.Drawing.Point(21, 110);
+        dataGridView1.Name = "dataGridView1";
+        dataGridView1.RowHeadersWidth = 51;
+        dataGridView1.Size = new System.Drawing.Size(428, 322);
+        dataGridView1.TabIndex = 2;
+        dataGridView1.Text = "dataGridView1";
+        dataGridView1.CellClick += new DataGridViewCellEventHandler(dataGridView1_CellClick);
+        // 
+        // NameColumn
+        // 
+        NameColumn.HeaderText = "Name";
+        NameColumn.MinimumWidth = 6;
+        NameColumn.Name = "NameColumn";
+        NameColumn.Width = 125;
+        // 
+        // PriceColumn
+        // 
+        PriceColumn.HeaderText = "Price";
+        PriceColumn.MinimumWidth = 6;
+        PriceColumn.Name = "PriceColumn";
+        PriceColumn.Width = 125;
+        // 
+        // DescriptionColumn
+        // 
+        DescriptionColumn.HeaderText = "Description";
+        DescriptionColumn.MinimumWidth = 6;
+        DescriptionColumn.Name = "DescriptionColumn";
+        DescriptionColumn.Width = 125;
+        // 
+        // button1
+        // 
+        button1.Location = new System.Drawing.Point(510, 293);
+        button1.Name = "button1";
+        button1.Size = new System.Drawing.Size(131, 32);
+        button1.TabIndex = 3;
+        button1.Text = "Add";
+        button1.UseVisualStyleBackColor = true;
+        button1.Click += new EventHandler(AddButton_Click);
+        // 
+        // button2
+        // 
+        button2.Location = new System.Drawing.Point(510, 343);
+        button2.Name = "button2";
+        button2.Size = new System.Drawing.Size(131, 32);
+        button2.TabIndex = 4;
+        button2.Text = "Delete";
+        button2.UseVisualStyleBackColor = true;
+        button2.Click += new EventHandler(DeleteButton_Click);
+        // 
+        // button3
+        // 
+        button3.Location = new System.Drawing.Point(510, 391);
+        button3.Name = "button3";
+        button3.Size = new System.Drawing.Size(131, 30);
+        button3.TabIndex = 5;
+        button3.Text = "Update";
+        button3.UseVisualStyleBackColor = true;
+        button3.Click += new EventHandler(ModifyButton_Click);
+        // 
+        // label3
+        // 
+        label3.Font = new System.Drawing.Font("Trebuchet MS", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)0));
+        label3.Location = new System.Drawing.Point(485, 80);
+        label3.Name = "label3";
+        label3.Size = new System.Drawing.Size(129, 30);
+        label3.TabIndex = 6;
+        label3.Text = "Name:";
+        // 
+        // textBox1
+        // 
+        textBox1.Location = new System.Drawing.Point(563, 80);
+        textBox1.Name = "textBox1";
+        textBox1.Size = new System.Drawing.Size(207, 27);
+        textBox1.TabIndex = 7;
+        // 
+        // label4
+        // 
+        label4.Font = new System.Drawing.Font("Trebuchet MS", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)0));
+        label4.Location = new System.Drawing.Point(485, 138);
+        label4.Name = "label4";
+        label4.Size = new System.Drawing.Size(94, 29);
+        label4.TabIndex = 8;
+        label4.Text = "Price:";
+        // 
+        // textBox2
+        // 
+        textBox2.Location = new System.Drawing.Point(563, 138);
+        textBox2.Name = "textBox2";
+        textBox2.Size = new System.Drawing.Size(207, 27);
+        textBox2.TabIndex = 9;
+        // 
+        // label5
+        // 
+        label5.Font = new System.Drawing.Font("Trebuchet MS", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)0));
+        label5.Location = new System.Drawing.Point(485, 188);
+        label5.Name = "label5";
+        label5.Size = new System.Drawing.Size(141, 35);
+        label5.TabIndex = 10;
+        label5.Text = "Description:";
+        // 
+        // textBox3
+        // 
+        textBox3.Location = new System.Drawing.Point(485, 226);
+        textBox3.Name = "textBox3";
+        textBox3.Size = new System.Drawing.Size(285, 27);
+        textBox3.TabIndex = 11;
+        // 
+        // button4
+        // 
+        button4.Location = new System.Drawing.Point(664, 391);
+        button4.Name = "button4";
+        button4.Size = new System.Drawing.Size(129, 29);
+        button4.TabIndex = 12;
+        button4.Text = "LogOut";
+        button4.UseVisualStyleBackColor = true;
+        button4.Click += new EventHandler(LogOut_Click);
+        // 
+        // Admin
+        // 
+        AutoScaleDimensions = new System.Drawing.SizeF(8F, 20F);
+        AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+        BackColor = System.Drawing.Color.LightSteelBlue;
+        ClientSize = new System.Drawing.Size(800, 450);
+        Controls.Add(button4);
+        Controls.Add(textBox3);
+        Controls.Add(label5);
+        Controls.Add(textBox2);
+        Controls.Add(label4);
+        Controls.Add(textBox1);
+        Controls.Add(label3);
+        Controls.Add(button3);
+        Controls.Add(button2);
+        Controls.Add(button1);
+        Controls.Add(dataGridView1);
+        Controls.Add(label2);
+        Controls.Add(label1);
+        Text = "Admin";
+        ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
+        ResumeLayout(false);
+        PerformLayout();
+    }
+
+    private System.Windows.Forms.Button button4;
+
+    private System.Windows.Forms.TextBox textBox3;
+
+    private System.Windows.Forms.TextBox textBox2;
+    private System.Windows.Forms.Label label5;
+
+    private System.Windows.Forms.TextBox textBox1;
+    private System.Windows.Forms.Label label4;
+
+    private System.Windows.Forms.DataGridViewTextBoxColumn PriceColumn;
+    private System.Windows.Forms.DataGridViewTextBoxColumn DescriptionColumn;
+    private System.Windows.Forms.Button button1;
+    private System.Windows.Forms.Button button2;
+    private System.Windows.Forms.Button button3;
+    private System.Windows.Forms.Label label3;
+
+    private System.Windows.Forms.DataGridViewTextBoxColumn NameColumn;
+
+    private System.Windows.Forms.DataGridView dataGridView1;
+
+    private System.Windows.Forms.Label label2;
+
+    private System.Windows.Forms.Label label1;
+
+    #endregion
+}

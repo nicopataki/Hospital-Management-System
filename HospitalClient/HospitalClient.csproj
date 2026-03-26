@@ -1,0 +1,52 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net9.0-windows</TargetFramework>
+        <UseWindowsForms>true</UseWindowsForms>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>disable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <Compile Update="gui\Pharmacy.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="gui\Section.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="gui\SignIn.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="gui\Order Status.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="gui\LogIn.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="gui\Admin.cs">
+        <SubType>Form</SubType>
+      </Compile>
+    </ItemGroup>
+
+    <ItemGroup>
+      <AdditionalFiles Include="gui\Admin.resx" />
+      <AdditionalFiles Include="gui\Order Status.resx" />
+      <AdditionalFiles Include="gui\Pharmacy.resx" />
+      <AdditionalFiles Include="gui\Section.resx" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.4" />
+      <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="9.0.4" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\HospitalModel\HospitalModel.csproj" />
+        <ProjectReference Include="..\HospitalNetworking\HospitalNetworking.csproj" />
+        <ProjectReference Include="..\HospitalPersistance\HospitalPersistance.csproj" />
+        <ProjectReference Include="..\HospitalServer\HospitalServer.csproj" />
+        <ProjectReference Include="..\HospitalServices\HospitalServices.csproj" />
+    </ItemGroup>
+
+</Project>

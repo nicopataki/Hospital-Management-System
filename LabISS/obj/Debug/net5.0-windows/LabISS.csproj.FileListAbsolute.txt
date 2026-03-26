@@ -1,0 +1,5 @@
+C:\Users\Asus\RiderProjects\LabISS\LabISS\obj\Debug\net5.0-windows\LabISS.csproj.AssemblyReference.cache
+C:\Users\Asus\RiderProjects\LabISS\LabISS\obj\Debug\net5.0-windows\LabISS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\RiderProjects\LabISS\LabISS\obj\Debug\net5.0-windows\LabISS.AssemblyInfoInputs.cache
+C:\Users\Asus\RiderProjects\LabISS\LabISS\obj\Debug\net5.0-windows\LabISS.AssemblyInfo.cs
+C:\Users\Asus\RiderProjects\LabISS\LabISS\obj\Debug\net5.0-windows\LabISS.csproj.CoreCompileInputs.cache
